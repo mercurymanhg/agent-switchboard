@@ -41,3 +41,8 @@ Include only commands and flags you have verified.
 
 Open an issue with the host, its version, the event name and the JSON payload (redact
 anything private). That payload becomes a test fixture.
+
+## Pull requests
+
+`main` is protected: changes arrive by pull request, the `ci` check must pass, history stays
+linear (squash or rebase), and a code owner reviews. Keep a PR to one concern.
