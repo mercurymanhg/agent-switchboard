@@ -1,0 +1,27 @@
+{
+  "name": "switchboard",
+  "displayName": "Switchboard",
+  "version": "0.1.0",
+  "description": "The intelligent layer between you and your AI coding agent: skill routing, prompt coaching, session memory, context budget, secret and token guards, auto-review - every part behind a switch.",
+  "author": {
+    "name": "mercurymanhg",
+    "url": "https://github.com/mercurymanhg"
+  },
+  "homepage": "https://github.com/mercurymanhg/agent-switchboard",
+  "repository": "https://github.com/mercurymanhg/agent-switchboard",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "hooks",
+    "context-engineering",
+    "token-optimization",
+    "prompt-engineering",
+    "memory",
+    "code-review",
+    "claude-code",
+    "codex",
+    "copilot",
+    "cursor",
+    "gemini-cli"
+  ]
+}

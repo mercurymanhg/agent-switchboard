@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Switchboard control surface. Run `sb --help`."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from switchboard.cli import main  # noqa: E402
+
+sys.exit(main())

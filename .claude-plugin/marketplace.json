@@ -1,0 +1,17 @@
+{
+  "name": "agent-switchboard",
+  "owner": {
+    "name": "mercurymanhg",
+    "url": "https://github.com/mercurymanhg"
+  },
+  "metadata": {
+    "description": "Switchboard: a switchable intelligence layer for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "switchboard",
+      "source": "./",
+      "description": "The intelligent layer between you and your AI coding agent: skill routing, prompt coaching, session memory, context budget, secret and token guards, auto-review - every part behind a switch."
+    }
+  ]
+}
