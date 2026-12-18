@@ -216,7 +216,7 @@ def cmd_doctor(args, root: Path) -> int:
         ok = ok and good
         print(f"{'ok  ' if good else 'FAIL'} {label}{' - ' + detail if detail else ''}")
 
-    check("python >= 3.9", sys.version_info >= (3, 9), sys.version.split()[0])
+    check("python >= 3.10", sys.version_info >= (3, 10), sys.version.split()[0])
     home = config.home()
     try:
         home.mkdir(parents=True, exist_ok=True)

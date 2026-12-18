@@ -105,7 +105,7 @@ class Flow(Sandbox):
         text = self.ctx(self.send("SessionStart", source="compact"))
         self.assertIn("kept across compaction", text)
         self.assertIn("add retry with jitter", text)
-        self.assertIn(os.path.join("src", "s3.py"), text)
+        self.assertIn("src/s3.py", text)
 
     def test_new_session_recalls_previous_one(self):
         self.send("UserPromptSubmit", prompt="add retry with jitter to the upload client in s3.py")

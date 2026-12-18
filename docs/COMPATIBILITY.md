@@ -79,7 +79,7 @@ always-on rules. Re-running replaces the block; `sb uninstall --rules` removes i
 
 ## Platforms
 
-Tested in CI on Linux, macOS and Windows with Python 3.9 and 3.13. On Windows without the
+Tested in CI on Linux, macOS and Windows with Python 3.10 and 3.14. On Windows without the
 symlink privilege, skills are copied instead of linked and marked so `sb uninstall` can remove
 them.
 

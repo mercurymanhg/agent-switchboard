@@ -231,9 +231,9 @@ def memory_record(ev: Event, cfg: dict, sess: dict, reply: Reply, root: Path) ->
     elif ev.name == "post_tool" and ev.is_edit and ev.file_path:
         path = Path(ev.file_path)
         try:
-            rel = str(path.resolve().relative_to(root)) if path.is_absolute() else str(path)
+            rel = (path.resolve().relative_to(root) if path.is_absolute() else path).as_posix()
         except ValueError:
-            rel = str(path)
+            rel = path.as_posix()
         sess["edits"] += 1
         if rel in sess["files"]:
             sess["files"].remove(rel)

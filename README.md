@@ -62,7 +62,7 @@ python3 ~/.switchboard/app/bin/sb install --host codex --rules   # adds a manage
 **Skills only**, through the [skills CLI](https://github.com/vercel-labs/skills):
 `npx skills add mercurymanhg/agent-switchboard`
 
-Requires Python 3.9 or newer. Restart the agent after installing.
+Requires Python 3.10 or newer. Restart the agent after installing.
 
 ## Host support
 
